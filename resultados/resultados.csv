@@ -1,0 +1,6 @@
+Algoritmo,Espera,Resposta,Turnaround,Throughput,CPU (%),Contextos,Benchmark (ms)
+FCFS,6.8,6.8,11.2,0.14,100.0,5,0.0251
+SJF,10.4,10.4,14.8,0.12,84.62,5,0.0267
+Prioridade,9.6,9.6,14.0,0.12,91.67,5,0.03
+Round Robin,11.6,1.8,16.0,0.14,100.0,12,0.0285
+Multilevel,9.6,9.6,14.0,0.12,91.67,5,0.0177
